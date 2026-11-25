@@ -1,0 +1,7 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+# yüz örnekleri kişisel veridir, depoya eklenmez
+data/
