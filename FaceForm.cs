@@ -34,6 +34,7 @@ public partial class FaceForm : Form
         Controls.Add(_pictureBox);
         Controls.Add(_infoLabel);
         Controls.Add(_toolbar);
+        Controls.Add(_samplesLabel); // en altta durur
 
         _openButton.Click += (_, _) => { StopCamera(); OpenImage(); };
         Load += (_, _) => LoadDetector();

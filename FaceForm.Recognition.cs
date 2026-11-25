@@ -20,7 +20,6 @@ public partial class FaceForm
             new Label { Text = "Etiket:", AutoSize = true, Margin = new Padding(12, 8, 0, 0) },
             _labelBox, _addSampleButton
         });
-        Controls.Add(_samplesLabel);
 
         _addSampleButton.Click += (_, _) => AddSample();
         Load += (_, _) => TrainFromStore();
