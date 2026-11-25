@@ -27,13 +27,14 @@ public partial class FaceForm : Form
         StartPosition = FormStartPosition.CenterScreen;
 
         _toolbar.Controls.Add(_openButton);
+        InitializeCamera();
 
         // Dock sırası: son eklenen önce yerleşir
         Controls.Add(_pictureBox);
         Controls.Add(_infoLabel);
         Controls.Add(_toolbar);
 
-        _openButton.Click += (_, _) => OpenImage();
+        _openButton.Click += (_, _) => { StopCamera(); OpenImage(); };
         Load += (_, _) => LoadDetector();
         FormClosed += (_, _) =>
         {
@@ -53,7 +54,7 @@ public partial class FaceForm : Form
         catch (Exception ex)
         {
             ShowError(ex.Message);
-            _openButton.Enabled = false;
+            _openButton.Enabled = _startCameraButton.Enabled = false;
         }
     }
 
