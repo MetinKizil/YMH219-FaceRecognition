@@ -28,6 +28,7 @@ public partial class FaceForm : Form
 
         _toolbar.Controls.Add(_openButton);
         InitializeCamera();
+        InitializeRecognition();
 
         // Dock sırası: son eklenen önce yerleşir
         Controls.Add(_pictureBox);
@@ -127,8 +128,6 @@ public partial class FaceForm : Form
 
         _infoLabel.Text = _faces.Length == 0 ? "Yüz algılanmadı." : $"Algılanan yüz sayısı: {_faces.Length}";
     }
-
-    private string Describe(Mat gray, Rect face) => "Yüz";
 
     private void ShowError(string message) =>
         MessageBox.Show(this, message, "Hata", MessageBoxButtons.OK, MessageBoxIcon.Error);
