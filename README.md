@@ -51,7 +51,15 @@ Uygulama yalnızca ders kapsamında, kişinin kendisi veya gönüllü örneklerl
 
 ## Ekran Görüntüleri
 
-_(en az 2 ekran görüntüsü eklenecek)_
+Gizlilik için yüz ve başka bir kişiye ait etiket adı görüntülerde sonradan bulanıklaştırılmıştır.
+
+**Gözlüklü tanıma**
+
+![Gözlüklü tanıma](screenshots/tanima-gozluklu.png)
+
+**Gözlüksüz tanıma**
+
+![Gözlüksüz tanıma](screenshots/tanima-gozluksuz.png)
 
 ## Bilinen Sınırlamalar
 
