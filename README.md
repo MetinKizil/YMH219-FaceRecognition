@@ -14,7 +14,9 @@ Nesne Tabanlı Programlama (YMH 219) dersi için OpenCV tabanlı, yüz algılaya
 
 ## Kurulum ve Çalıştırma
 
-Gereksinim: Windows, .NET 8 SDK; canlı algılama için kamera.
+Gereksinim: 64 bit Windows, .NET 8 SDK (veya ".NET masaüstü geliştirme" yüklü Visual Studio 2022); canlı algılama için kamera. İlk derlemede NuGet paketleri için internet gerekir.
+
+Yüz örnekleri depoda yoktur; her bilgisayarda uygulama içinden yeniden eklenir. OpenCV açılmazsa Microsoft Visual C++ Redistributable (x64) kurulu olmalıdır.
 
 ```bash
 dotnet run
